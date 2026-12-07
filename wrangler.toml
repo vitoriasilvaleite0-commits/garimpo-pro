@@ -10,4 +10,4 @@ crons = ["0 11 * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "garimpo-catalogo"
-database_id = "SUBSTITUA_PELO_ID_D1"
+database_id = "830617fa-a931-42e3-910e-8f0c3f3b6519"
