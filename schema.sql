@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS products (id TEXT PRIMARY KEY, store TEXT NOT NULL, title TEXT NOT NULL, category TEXT NOT NULL, price REAL, old_price REAL, image TEXT, link TEXT NOT NULL, sales INTEGER, sales_period TEXT, updated TEXT NOT NULL, active INTEGER NOT NULL DEFAULT 1, source TEXT NOT NULL DEFAULT 'manual');
+CREATE INDEX IF NOT EXISTS products_active ON products(active,updated);
+CREATE TABLE IF NOT EXISTS runs (id TEXT PRIMARY KEY, created TEXT NOT NULL, status TEXT NOT NULL, detail TEXT NOT NULL);
